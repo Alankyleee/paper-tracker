@@ -1,0 +1,18 @@
+[project]
+name = "papers-rss-worker"
+version = "0.1.0"
+description = "Journal RSS tracking - Celery Worker"
+requires-python = ">=3.11"
+dependencies = [
+    "celery>=5.3.6",
+    "redis>=5.0.1",
+    "feedparser>=6.0.11",
+    "httpx>=0.26.0",
+    "sqlalchemy>=2.0.25",
+    "psycopg2-binary>=2.9.9",
+    "python-dotenv>=1.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
